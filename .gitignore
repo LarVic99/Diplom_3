@@ -1,0 +1,14 @@
+.env
+.idea
+.pytest_cache
+.pytest_cache/
+__pycache__
+__pycache__/
+.vscode
+.vscode/
+locators/.pytest_cache
+locators/__pycache__
+pages/.pytest_cache
+pages/__pycache__
+tests/.pytest_cache
+tests/__pycache__
